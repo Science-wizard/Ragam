@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", "Georgia", serif;
+  --font-sans: "Inter", ui-sans-system, system-ui, sans-serif;
+  --font-hindi: "Tiro Devanagari Hindi", serif;
+
+  --color-ivory: #faf6ee;
+  --color-paper: #f3ecdd;
+  --color-parchment: #ece2cc;
+  --color-ink: #232038;
+  --color-ink-soft: #4a4664;
+  --color-midnight: #171d38;
+  --color-indigo-deep: #232b52;
+  --color-indigo-soft: #3c467a;
+  --color-saffron: #c97b2d;
+  --color-saffron-deep: #a85f1c;
+  --color-gold: #b9975b;
+  --color-gold-soft: #d8c49a;
+  --color-maroon: #6e2b3a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  /* subtle paper texture via layered gradients */
+  background-image:
+    radial-gradient(ellipse 80% 50% at 20% -10%, rgba(185, 151, 91, 0.12), transparent),
+    radial-gradient(ellipse 60% 40% at 100% 0%, rgba(35, 43, 82, 0.08), transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* thin elegant scrollbar for keyboard overflow */
+.scroll-x-thin::-webkit-scrollbar { height: 6px; }
+.scroll-x-thin::-webkit-scrollbar-thumb { background: var(--color-gold-soft); border-radius: 999px; }
+.scroll-x-thin::-webkit-scrollbar-track { background: transparent; }
+
+@keyframes pulse-ring {
+  0% { transform: scale(1); opacity: 0.55; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+.animate-pulse-ring { animation: pulse-ring 1.6s ease-out infinite; }
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-up { animation: fade-up 0.55s ease-out both; }
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.animate-spin-slow { animation: spin-slow 14s linear infinite; }
+
+/* harmonium key press feel */
+.key-white:active, .key-white.key-active { background: linear-gradient(#e8dcc0, #d9c9a6) !important; }
+.key-black:active, .key-black.key-active { background: linear-gradient(#5a3d1e, #3d2812) !important; }

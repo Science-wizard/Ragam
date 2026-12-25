@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="30" fill="#171d38"/>
+  <circle cx="32" cy="32" r="22" fill="none" stroke="#b9975b" stroke-width="2"/>
+  <circle cx="32" cy="32" r="13" fill="none" stroke="#d8c49a" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="4.5" fill="#c97b2d"/>
+  <text x="32" y="37" font-family="Georgia, serif" font-size="13" fill="#faf6ee" text-anchor="middle">Sa</text>
+</svg>
